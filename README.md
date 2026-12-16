@@ -1,2 +1,2 @@
-# 1tz-editor-portfolio
+tz-editor-portfolio
 Editer
